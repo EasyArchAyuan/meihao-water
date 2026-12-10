@@ -222,6 +222,24 @@
       "keywords": ["廊坊桶装水", "廊坊送水", "桶装水标签", "产品类别"],
       "used": true,
       "publishedSlug": "bottled-water-label-category-langfang"
+    },
+    {
+      "id": "idea-25",
+      "pillar": "P3",
+      "title": "新房装修完，第一桶桶装水别急着订",
+      "angle": "场景方案向：装修收尾后订水排在前头，往往水先到、人未住；观点落在「先收拾容器和管路，再让水进场」——入户管放水冲洗、新饮水机内胆空放、位置避开灶台与直射，然后叫水；落到新小区覆盖范围与选购规格",
+      "keywords": ["廊坊桶装水", "廊坊送水", "新房装修", "饮水机"],
+      "used": true,
+      "publishedSlug": "new-home-first-bottled-water-order-langfang"
+    },
+    {
+      "id": "idea-26",
+      "pillar": "P4",
+      "title": "送水上门人不在家，廊坊人怎么办",
+      "angle": "本地服务向：白天上班家里没人，下单时报清门牌与可收货时段、物业能否代收、门口能否临时搁置，减少跑空；附覆盖片区与公众号下单流程",
+      "keywords": ["廊坊送水上门", "廊坊桶装水配送", "订水流程"],
+      "used": false,
+      "publishedSlug": null
     }
   ]
 }
