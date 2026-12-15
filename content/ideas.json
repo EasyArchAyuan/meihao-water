@@ -240,6 +240,24 @@
       "keywords": ["廊坊送水上门", "廊坊桶装水配送", "订水流程"],
       "used": true,
       "publishedSlug": "bottled-water-delivery-not-at-home-langfang"
+    },
+    {
+      "id": "idea-27",
+      "pillar": "P1",
+      "title": "冬天桶装水桶壁起雾，是水出问题了吗",
+      "angle": "科普温差结露：雾气在桶外不在桶内，不是漏气也不是变质；明确观点：冬天桶壁起雾是温差信号不是水质信号，该防的是水桶位置（远离暖气/地暖出风口/朝南窗台、别在无暖气阳台过夜）与开封后的天数，附冬季饮水节奏与规格建议",
+      "keywords": ["廊坊桶装水", "廊坊送水", "桶装水结露", "冬季饮水"],
+      "used": true,
+      "publishedSlug": "winter-bottled-water-condensation-langfang"
+    },
+    {
+      "id": "idea-28",
+      "pillar": "P4",
+      "title": "廊坊降温下雪天叫桶装水，送水时间怎么约",
+      "angle": "本地服务向：雨雪降温天路滑、小区门口停车难，下单时把小区路况、可收货时段、能否送到单元门口说清；附覆盖片区与公众号下单流程",
+      "keywords": ["廊坊送水上门", "廊坊桶装水配送", "雪天订水"],
+      "used": false,
+      "publishedSlug": ""
     }
   ]
 }
